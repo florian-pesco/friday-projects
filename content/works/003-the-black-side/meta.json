@@ -1,0 +1,55 @@
+{
+  "number": 3,
+  "slug": "the-black-side",
+  "date": "2026-11-13",
+  "accent": {
+    "light": "#a8740f",
+    "dark": "#e0aa3e"
+  },
+  "draft": false,
+  "kind": {
+    "en": "Chess course for the phone",
+    "de": "Schachkurs fürs Handy"
+  },
+  "madeWith": "HTML, JavaScript, chess.js, Stockfish",
+  "links": {
+    "download": null,
+    "demo": null,
+    "source": null
+  },
+  "shots": {
+    "3-lesson": {
+      "en": "A lesson on the Advance Variation of the Caro-Kann. The board shows Black at the bottom, and the note for each move sits right below it.",
+      "de": "Eine Lektion zur Vorstoßvariante der Caro-Kann. Auf dem Brett steht Schwarz unten, und die Anmerkung zum Zug steht direkt darunter."
+    },
+    "2-course": {
+      "en": "The course overview with its eight chapters.",
+      "de": "Die Kursübersicht mit ihren acht Kapiteln."
+    },
+    "4-train": {
+      "en": "The puzzle sets in the training tab.",
+      "de": "Die Aufgabensets im Trainingsbereich."
+    },
+    "5-game": {
+      "en": "An annotated master game, Reshevsky against Petrosian, 1953, at the move of the exchange sacrifice.",
+      "de": "Eine kommentierte Meisterpartie, Reshevsky gegen Petrosjan, 1953, beim Zug des Qualitätsopfers."
+    },
+    "1-today": {
+      "en": "The start screen with the next lesson and the day's review.",
+      "de": "Der Startbildschirm mit der nächsten Lektion und der Wiederholung des Tages."
+    },
+    "6-notebook": {
+      "en": "The notebook with the repertoire map opened.",
+      "de": "Das Notizbuch mit aufgeklappter Repertoire-Übersicht."
+    }
+  },
+  "status": {
+    "en": "Finished, second version",
+    "de": "Fertig, zweite Fassung"
+  },
+  "cover": [
+    "3-lesson",
+    "5-game",
+    "4-train"
+  ]
+}

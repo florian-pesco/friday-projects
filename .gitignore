@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.DS_Store
+# Personal print material (business card), kept out of the public repository
+print/

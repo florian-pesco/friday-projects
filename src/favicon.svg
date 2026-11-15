@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<style>.f{fill:#111}.o{fill:none;stroke:#111;stroke-width:1.5}@media (prefers-color-scheme:dark){.f{fill:#eee}.o{stroke:#eee}}</style>
+<rect class="o" x="2.75" y="6.75" width="7.5" height="7.5"/><rect class="o" x="12.25" y="6.75" width="7.5" height="7.5"/><rect class="o" x="21.75" y="6.75" width="7.5" height="7.5"/>
+<rect class="o" x="2.75" y="17.75" width="7.5" height="7.5"/><rect class="f" x="11.5" y="17" width="9" height="9"/><rect class="o" x="21.75" y="17.75" width="7.5" height="7.5"/>
+</svg>

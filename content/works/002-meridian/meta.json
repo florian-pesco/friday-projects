@@ -1,0 +1,65 @@
+{
+  "number": 2,
+  "slug": "meridian",
+  "date": "2026-11-06",
+  "accent": {
+    "light": "#7b5fb0",
+    "dark": "#b39ddb"
+  },
+  "draft": false,
+  "kind": {
+    "en": "Android app",
+    "de": "Android-App"
+  },
+  "madeWith": "Kotlin, Jetpack Compose",
+  "links": {
+    "download": {
+      "file": "Meridian-1.2.apk",
+      "label": {
+        "en": "Download the APK",
+        "de": "APK herunterladen"
+      },
+      "note": {
+        "en": "Version 1.2, 1.9 MB, Android 8 or newer",
+        "de": "Version 1.2, 1,9 MB, ab Android 8"
+      }
+    },
+    "demo": null,
+    "source": null
+  },
+  "shots": {
+    "1-now": {
+      "en": "The home screen: a 24-hour dial with coloured arcs for sleep, work and meals, and a running timer in the middle.",
+      "de": "Der Startbildschirm: ein 24-Stunden-Ring mit farbigen Bögen für Schlaf, Arbeit und Essen, in der Mitte läuft die Zeit."
+    },
+    "2-days": {
+      "en": "A single day as a strip, with every entry listed below.",
+      "de": "Ein einzelner Tag als Streifen, darunter alle Einträge."
+    },
+    "3-patterns": {
+      "en": "A week as seven stacked strips, like a barcode.",
+      "de": "Eine Woche als sieben gestapelte Streifen, wie ein Strichcode."
+    },
+    "4-month": {
+      "en": "A month as a calendar of small day rings.",
+      "de": "Ein Monat als Kalender aus kleinen Tagesringen."
+    },
+    "6-alarms": {
+      "en": "Alarms and quick timers.",
+      "de": "Wecker und schnelle Timer."
+    },
+    "7-widget": {
+      "en": "The home screen widget with today's dial.",
+      "de": "Das Widget für den Homescreen mit dem heutigen Ring."
+    }
+  },
+  "status": {
+    "en": "Finished, version 1.2",
+    "de": "Fertig, Version 1.2"
+  },
+  "cover": [
+    "1-now",
+    "3-patterns",
+    "4-month"
+  ]
+}

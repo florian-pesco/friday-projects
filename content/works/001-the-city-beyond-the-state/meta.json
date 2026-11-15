@@ -1,0 +1,43 @@
+{
+  "number": 1,
+  "slug": "the-city-beyond-the-state",
+  "date": "2026-10-30",
+  "accent": {
+    "light": "#2f6b4f",
+    "dark": "#8cc7a8"
+  },
+  "draft": false,
+  "kind": {
+    "en": "Nonfiction book, English",
+    "de": "Sachbuch, Englisch"
+  },
+  "madeWith": "Markdown, Pandoc, WeasyPrint",
+  "status": {
+    "en": "Finished, second edition",
+    "de": "Fertig, zweite Fassung"
+  },
+  "cover": [
+    "1-title",
+    "2-chapter",
+    "3-vision"
+  ],
+  "links": {
+    "download": null,
+    "demo": null,
+    "source": null
+  },
+  "shots": {
+    "1-title": {
+      "en": "The title page of the PDF edition.",
+      "de": "Die Titelseite der PDF-Ausgabe."
+    },
+    "2-chapter": {
+      "en": "A page from chapter 1, \"A Familiar World in Different Cities\".",
+      "de": "Eine Seite aus Kapitel 1, „A Familiar World in Different Cities“."
+    },
+    "3-vision": {
+      "en": "The opening of the first Vision, Barcelona in 2036, marked as fiction.",
+      "de": "Der Beginn der ersten Vision, Barcelona im Jahr 2036, als Fiktion gekennzeichnet."
+    }
+  }
+}

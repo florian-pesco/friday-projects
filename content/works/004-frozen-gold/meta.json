@@ -1,0 +1,50 @@
+{
+  "number": 4,
+  "slug": "frozen-gold",
+  "date": "2026-11-20",
+  "accent": {
+    "light": "#3f5a6e",
+    "dark": "#a9bfcf"
+  },
+  "draft": false,
+  "kind": {
+    "en": "Nonfiction book, German",
+    "de": "Sachbuch, Deutsch"
+  },
+  "madeWith": "Markdown, Typst, Python",
+  "status": {
+    "en": "First draft, revision in progress",
+    "de": "Erstfassung, Überarbeitung läuft"
+  },
+  "cover": [
+    "1-cover",
+    "2-page"
+  ],
+  "links": {
+    "download": null,
+    "demo": null,
+    "source": null
+  },
+  "shots": {
+    "1-cover": {
+      "en": "The front cover: contour lines of the mountains around the town, with the title \"Gefrorenes Gold\".",
+      "de": "Der Umschlag: Höhenlinien der Berge rund um den Ort, mit dem Titel „Gefrorenes Gold“."
+    },
+    "2-page": {
+      "en": "A page from chapter 1 with a relief map of the town and the glacier above it.",
+      "de": "Eine Seite aus Kapitel 1 mit einer Reliefkarte des Orts und des Gletschers darüber."
+    },
+    "3-map": {
+      "en": "Overview map of southern Peru with La Rinconada near Lake Titicaca.",
+      "de": "Übersichtskarte des südlichen Peru mit La Rinconada nahe dem Titicacasee."
+    },
+    "4-cachorreo": {
+      "en": "Infographic of the cachorreo: about 28 days of unpaid work, then one or two days on which miners keep the ore they carry out.",
+      "de": "Infografik zum Cachorreo: etwa 28 Tage Arbeit ohne Lohn, dann ein oder zwei Tage, an denen die Arbeiter das Erz behalten, das sie hinaustragen."
+    },
+    "5-profile": {
+      "en": "Elevation profile of the road from Juliaca up to La Rinconada.",
+      "de": "Höhenprofil der Straße von Juliaca hinauf nach La Rinconada."
+    }
+  }
+}
