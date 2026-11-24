@@ -14,7 +14,17 @@
   "madeWith": "HTML, JavaScript, chess.js, Stockfish",
   "links": {
     "download": null,
-    "demo": null,
+    "demo": {
+      "file": "course.html",
+      "label": {
+        "en": "Open the course",
+        "de": "Kurs öffnen"
+      },
+      "note": {
+        "en": "Runs in the browser. Progress is saved in that browser only.",
+        "de": "Läuft im Browser. Der Fortschritt bleibt nur in diesem Browser gespeichert."
+      }
+    },
     "source": null
   },
   "shots": {

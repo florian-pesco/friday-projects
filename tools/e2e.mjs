@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { launch } from './browser.mjs';
 
 const DIST = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'dist');
-const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2' };
+const TYPES = { '.pdf': 'application/pdf', '.epub': 'application/epub+zip', '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2' };
 const server = http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, 'http://x').pathname).replace(/^\/friday-projects/, '');
   if (p.endsWith('/')) p += 'index.html';
@@ -83,6 +83,27 @@ ok(await page.evaluate(() => getComputedStyle(document.body).fontFamily.includes
 await page.locator('.lost a').first().click();
 await page.waitForURL(base);
 ok(true, '404 links back home');
+
+// Hosted chess course opens from both language versions and works
+for (const p of ['works/the-black-side/', 'de/works/the-black-side/']) {
+  await page.goto(base + p);
+  const href = await page.locator('.actions a').first().getAttribute('href');
+  const course = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  const cerr = [];
+  course.on('pageerror', (e) => cerr.push(e.message));
+  const r = await course.goto(new URL(href, page.url()).href, { waitUntil: 'load' });
+  await course.waitForSelector('.board .sq, nav, main', { timeout: 10000 });
+  await course.evaluate(() => { location.hash = 'l-caro-advance'; });
+  await course.waitForTimeout(800);
+  const squares = await course.locator('.board .sq').count();
+  ok(r.status() === 200 && squares >= 64 && cerr.length === 0, `course opens from /${p} and shows a board (${squares} squares) ${cerr.join(' | ')}`);
+  await course.close();
+}
+// Book downloads are served
+await page.goto(base + 'de/works/the-city-beyond-the-state/');
+const dls = await page.locator('.actions a[download]').evaluateAll((as) => as.map((a) => a.href));
+ok(dls.length === 2, 'book offers two downloads');
+for (const u of dls) { const res = await page.request.get(u); ok(res.ok() && (await res.body()).length > 50000, `download ${u.split('/').pop()} is served`); }
 
 // Without JavaScript
 const ctx = await browser.newContext({ javaScriptEnabled: false });

@@ -168,6 +168,7 @@ function loadWorks() {
       meta.shots[base].size = webpSize(path.join(wdir, meta.shots[base].files.light));
       for (const lang of LANGS) if (!meta.shots[base][lang]) throw new Error(`${name}: image "${base}" needs a description in "${lang}"`);
     }
+    for (const f of [meta.links?.download, meta.links?.demo].flat().filter((x) => x?.file)) if (!fs.existsSync(path.join(wdir, f.file))) throw new Error(`${name}: linked file ${f.file} not found`);
     for (const base of meta.cover || []) if (!meta.shots?.[base]) throw new Error(`${name}: cover image "${base}" is not listed under "shots"`);
     if (!meta.draft) {
       for (const key of ['kind', 'status']) for (const lang of LANGS) if (!meta[key]?.[lang]) throw new Error(`${name}: meta.json needs "${key}" in "${lang}"`);
@@ -367,8 +368,11 @@ function workPage(work, works, lang) {
   const home = r + langPrefix(lang);
   const actions = [];
   const { download, demo, source } = work.links || {};
-  if (demo) actions.push(`<a class="action" href="${esc(demo.url)}">${esc(demo.label?.[lang] || t.demo)} <span aria-hidden="true">↗</span></a>`);
-  if (download) actions.push(`<a class="action" href="${r}works/${work.slug}/${download.file}" download><span aria-hidden="true">↓</span> ${esc(download.label[lang])}</a>${download.note ? `<span class="note">${esc(download.note[lang])}</span>` : ''}`);
+  const own = (file) => `${r}works/${work.slug}/${file}`; // a file shipped with the entry
+  // demo: { url } for an external page or { file } for a page shipped with the entry.
+  if (demo) actions.push(`<a class="action" href="${esc(demo.file ? own(demo.file) : demo.url)}">${esc(demo.label?.[lang] || t.demo)} <span aria-hidden="true">${demo.file ? '→' : '↗'}</span></a>${demo.note ? `<span class="note">${esc(demo.note[lang])}</span>` : ''}`);
+  // download: one { file, label, note } or a list of them.
+  for (const d of [download].flat().filter(Boolean)) actions.push(`<a class="action" href="${own(d.file)}" download><span aria-hidden="true">↓</span> ${esc(d.label[lang])}</a>${d.note ? `<span class="note">${esc(d.note[lang])}</span>` : ''}`);
   if (source) actions.push(`<a class="action quiet" href="${esc(source.url)}">${esc(source.label?.[lang] || t.source)} <span aria-hidden="true">↗</span></a>`);
   const i = works.indexOf(work);
   const newer = works[i - 1];

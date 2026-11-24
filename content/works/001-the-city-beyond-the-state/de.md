@@ -22,7 +22,7 @@ Zwischen den Teilen stehen vier kurze erzählte Visionen: Barcelona 2036, Lagos 
 
 Die erste Fassung hatte zwölf Kapitel und etwa 12.000 Wörter. Ihre größte Schwäche war, dass sie nur auf Europa schaute. Die zweite Fassung ergänzt Stadtstaaten anderer Kontinente, ein Kapitel darüber, was Städte tatsächlich kontrollieren, vier weitere Szenarien, die Charta und die Visionen.
 
-PDF und EPUB entstehen aus einem einzigen Markdown-Manuskript. Dazu gehören eine kommentierte Quellenliste und redaktionelle Anmerkungen.
+PDF und EPUB entstehen aus einem einzigen Markdown-Manuskript. Am Ende steht eine Anmerkung zu den Quellen.
 
 ## Grenzen
 

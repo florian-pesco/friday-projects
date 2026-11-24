@@ -30,4 +30,4 @@ Ideen für kommende Freitage gehören in die [Ideenkiste](ideas/). Neue Projekte
 
 ## Diese Seite
 
-Eine kleine statische Seite, erzeugt aus Textdateien, gesetzt in Archivo und IBM Plex Mono. Keine Cookies, kein Tracking, keine Anfragen an fremde Server.
+Eine kleine statische Seite, erzeugt aus Textdateien, gesetzt in Archivo und IBM Plex Mono. Sie setzt keine Cookies und zählt keine Besucher. Die Seiten selbst laden nichts von fremden Servern; The Black Side läuft als eigene App und lädt ihre Schriften von Google Fonts.

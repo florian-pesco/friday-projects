@@ -14,7 +14,8 @@ const fail = (msg) => { console.log(`FAIL ${msg}`); problems++; };
 
 const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]));
 const files = walk(DIST);
-const pages = files.filter((f) => f.endsWith('.html'));
+// Site pages only. Other HTML files (a project's own app, shipped as a demo) are left alone.
+const pages = files.filter((f) => /(^|\/)(index|404)\.html$/.test(f));
 
 function resolves(from, ref) {
   let target = ref.split('#')[0].split('?')[0];

@@ -22,7 +22,7 @@ Four short fictional Visions sit between the parts: Barcelona in 2036, Lagos in 
 
 The first version had twelve chapters and about 12,000 words. The main weakness found in review was that it only looked at Europe. The second edition added city-states from other continents, a chapter on what cities actually control, four further scenarios, the charter and the Visions.
 
-The PDF and EPUB are generated from a single Markdown manuscript. An annotated source list and editorial notes come with the book.
+The PDF and EPUB are generated from a single Markdown manuscript. The book ends with a note on its sources.
 
 ## Limitations
 

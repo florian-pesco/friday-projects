@@ -30,4 +30,4 @@ Ideas for future Fridays go in the [idea box](ideas/). New projects also appear 
 
 ## This site
 
-A small static site generated from text files, set in Archivo and IBM Plex Mono. No cookies, no tracking, no external requests.
+A small static site generated from text files, set in Archivo and IBM Plex Mono. It sets no cookies and does no tracking. The pages themselves load nothing from other servers; The Black Side, which runs as its own app, loads its fonts from Google Fonts.

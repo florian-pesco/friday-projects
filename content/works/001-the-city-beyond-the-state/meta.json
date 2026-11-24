@@ -22,7 +22,30 @@
     "3-vision"
   ],
   "links": {
-    "download": null,
+    "download": [
+      {
+        "file": "the-city-beyond-the-state.pdf",
+        "label": {
+          "en": "PDF",
+          "de": "PDF"
+        },
+        "note": {
+          "en": "About 130 pages, 0.4 MB",
+          "de": "Etwa 130 Seiten, 0,4 MB"
+        }
+      },
+      {
+        "file": "the-city-beyond-the-state.epub",
+        "label": {
+          "en": "EPUB",
+          "de": "EPUB"
+        },
+        "note": {
+          "en": "For e-readers, 0.1 MB",
+          "de": "Für E-Reader, 0,1 MB"
+        }
+      }
+    ],
     "demo": null,
     "source": null
   },
