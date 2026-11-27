@@ -1,0 +1,55 @@
+{
+  "number": 5,
+  "slug": "prepper-stick",
+  "date": "2026-11-27",
+  "accent": {
+    "light": "#c2410c",
+    "dark": "#ff7a3d"
+  },
+  "draft": true,
+  "kind": {
+    "en": "Offline emergency kit on a USB stick",
+    "de": "Offline-Notfallkit auf einem USB-Stick"
+  },
+  "status": {
+    "en": "Finished, version 1.0, built and verified on the stick",
+    "de": "Fertig, Version 1.0, auf dem Stick gebaut und geprüft"
+  },
+  "madeWith": "Go, Python, JavaScript, Kiwix, llama.cpp, MapLibre",
+  "cover": [
+    "1-home",
+    "5-ai",
+    "4-map"
+  ],
+  "links": {
+    "download": null,
+    "demo": null,
+    "source": null
+  },
+  "shots": {
+    "1-home": {
+      "en": "The home screen: tiles for common situations such as a medical emergency, a power cut or an evacuation, and the emergency numbers for the chosen region.",
+      "de": "Der Startbildschirm: Kacheln für häufige Lagen wie medizinischer Notfall, Stromausfall oder Evakuierung, darunter die Notrufnummern der gewählten Region."
+    },
+    "5-ai": {
+      "en": "The offline AI answering a question about a bleeding wound, based on articles from the offline medical library.",
+      "de": "Die Offline-KI beantwortet eine Frage zu einer blutenden Wunde, gestützt auf Artikel aus der Offline-Medizinbibliothek."
+    },
+    "4-map": {
+      "en": "The offline map of central Munich at street level, with a police station highlighted as a help point.",
+      "de": "Die Offline-Karte der Münchner Innenstadt auf Straßenebene, eine Polizeiwache ist als Hilfepunkt hervorgehoben."
+    },
+    "2-blackout": {
+      "en": "The power-cut checklist, split into phases from the first 15 minutes to the following days.",
+      "de": "Die Checkliste zum Stromausfall, eingeteilt in Phasen von den ersten 15 Minuten bis zu den Folgetagen."
+    },
+    "3-water": {
+      "en": "The water calculator: drops of bleach for a given amount of water and bleach strength.",
+      "de": "Der Wasserrechner: Tropfen Chlorbleiche für eine bestimmte Wassermenge und Konzentration."
+    },
+    "6-print": {
+      "en": "Printable credit-card-sized cards for the wallet, the grab bag and the fuse box.",
+      "de": "Druckbare Karten im Scheckkartenformat für Geldbörse, Notgepäck und Sicherungskasten."
+    }
+  }
+}
