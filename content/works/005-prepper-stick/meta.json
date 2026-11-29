@@ -6,7 +6,7 @@
     "light": "#c2410c",
     "dark": "#ff7a3d"
   },
-  "draft": true,
+  "draft": false,
   "kind": {
     "en": "Offline emergency kit on a USB stick",
     "de": "Offline-Notfallkit auf einem USB-Stick"

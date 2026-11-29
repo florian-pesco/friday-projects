@@ -111,6 +111,18 @@ const plain = await ctx.newPage();
 await plain.goto(base);
 ok((await plain.locator('[data-next-friday]').innerText()).length > 3, 'next Friday is shown without JavaScript');
 
+// Phone width, also with the phone's text size turned up: no page may scroll sideways
+const phone = await browser.newPage({ viewport: { width: 360, height: 740 }, isMobile: true });
+const slugs = fs.readdirSync(path.join(DIST, 'works'));
+for (const p of ['', 'ideas/', ...slugs.map((s) => `works/${s}/`)]) for (const lang of ['', 'de/']) {
+  await phone.goto(base + lang + p);
+  for (const scale of [1, 1.5]) {
+    const w = await phone.evaluate((k) => { document.documentElement.style.fontSize = `${k * 100}%`; return document.documentElement.scrollWidth; }, scale);
+    ok(w <= 360, `/${lang}${p} fits a 360px phone at ${scale * 100}% text (width ${w})`);
+  }
+}
+await phone.close();
+
 ok(errors.length === 0, `no JavaScript errors ${errors.join(' | ')}`);
 await browser.close();
 server.close();
