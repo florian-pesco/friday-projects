@@ -22,8 +22,28 @@
     "4-map"
   ],
   "links": {
-    "download": null,
-    "demo": null,
+    "download": {
+      "file": "prepper-stick-builder-1.0.zip",
+      "label": {
+        "en": "Download the builder",
+        "de": "Builder herunterladen"
+      },
+      "note": {
+        "en": "ZIP, 0.2 MB. Python 3.11 and Go 1.22 build your own stick from official sources.",
+        "de": "ZIP, 0,2 MB. Mit Python 3.11 und Go 1.22 baust du deinen eigenen Stick aus offiziellen Quellen."
+      }
+    },
+    "demo": {
+      "file": "kit/kit.html",
+      "label": {
+        "en": "Try the kit",
+        "de": "Kit ausprobieren"
+      },
+      "note": {
+        "en": "Pocket mode in the browser: checklists, tools and print cards. Library, map and AI need the stick.",
+        "de": "Taschenmodus im Browser: Checklisten, Werkzeuge und Druckkarten. Bibliothek, Karte und KI brauchen den Stick."
+      }
+    },
     "source": null
   },
   "shots": {

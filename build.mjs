@@ -509,7 +509,7 @@ function build() {
   for (const w of works) {
     for (const f of fs.readdirSync(w.dir)) {
       if (/\.(md|json)$/.test(f)) continue;
-      fs.cpSync(path.join(w.dir, f), path.join(DIST, 'works', w.slug, f));
+      fs.cpSync(path.join(w.dir, f), path.join(DIST, 'works', w.slug, f), { recursive: true });
     }
   }
   fs.cpSync(path.join(ROOT, 'src/fonts'), path.join(DIST, 'assets/fonts'), { recursive: true });
